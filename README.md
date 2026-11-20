@@ -44,3 +44,5 @@ full table are in [PROGRESS.md](PROGRESS.md).
 Every task starts from the CS 498 HW3 K1 walking policy. Its reward functions and weights are
 graded coursework, so they are not published (`k1_push/hw3/` explains where they plug in).
 Everything else in `k1_push/` is the project's own code.
+
+Videos and write-up: [hridikhingorani.com](https://hridikhingorani.com)
