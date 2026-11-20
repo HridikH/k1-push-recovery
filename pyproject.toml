@@ -1,0 +1,32 @@
+[project]
+name = "k1-push-recovery"
+version = "0.1.0"
+description = "Push-robust walking for the Booster K1 (CS 498 Team 4)"
+requires-python = ">=3.13"
+dependencies = [
+    "booster_mjlab",
+    "mjlab",
+]
+
+[project.scripts]
+train = "booster_mjlab.scripts.train:main"
+play = "booster_mjlab.scripts.play:main"
+list_envs = "mjlab.scripts.list_envs:main"
+
+[project.entry-points."mjlab.tasks"]
+k1_push = "k1_push"
+
+[build-system]
+requires = ["uv_build>=0.9.5,<0.10.0"]
+build-backend = "uv_build"
+
+[tool.uv.build-backend]
+module-root = ""
+module-name = "k1_push"
+
+[tool.uv.sources]
+booster_mjlab = { git = "https://github.com/IntelligentRoboticsLab/booster_mjlab" }
+mjlab = { git = "https://github.com/mujocolab/mjlab", rev = "b517e0c489139e7fcee95702cfb2b01931264985" }
+
+[dependency-groups]
+dev = ["ruff>=0.14.4"]
