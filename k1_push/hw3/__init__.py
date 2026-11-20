@@ -2,7 +2,7 @@
 
 Every project task starts from the HW3 K1 walking policy. Its reward functions
 (`rewards.py`) and reward weights/terms (`solution.py`) are graded coursework, so
-they are not published. Code is available on request for reviewers.
+they are not published.
 
 To run the project, drop those two files into this folder. Everything that is
 ours (push events, curricula, domain randomization, benchmark, checks) lives in
